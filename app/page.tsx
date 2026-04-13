@@ -1,11 +1,17 @@
 "use client";
 import { useState } from "react";
 
+type ResultType = {
+  headline: string;
+  cta: string;
+  banner: string;
+};
+
 export default function Home() {
   const [ad, setAd] = useState("");
   const [url, setUrl] = useState("");
   const [loading, setLoading] = useState(false);
-  const [result, setResult] = useState(null);
+  const [result, setResult] = useState<ResultType | null>(null);
 
   const generate = async () => {
     setLoading(true);
