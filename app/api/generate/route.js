@@ -1,4 +1,5 @@
 import Groq from "groq-sdk";
+export const runtime = "nodejs";
 
 const client = new Groq({
   apiKey: process.env.GROQ_API_KEY, // ✅ FIX ENV NAME
